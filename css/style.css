@@ -86,7 +86,7 @@ h2{font-size:clamp(42px,5vw,64px);color:var(--forest);margin-bottom:25px}
 .collections .section-heading{text-align:left;margin-left:0;margin-bottom:45px}
 .collection-grid{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:14px}
 .collection-card{position:relative;min-height:430px;display:flex;align-items:flex-end;background-size:cover;background-position:center;overflow:hidden}
-.collection-belize{background-image:url('../images/blinkita-jungle.jpg')}
+.collection-belize{background-image:url('../images/blinkitajungle.jpg')}
 .collection-sanctuary{background-image:url('../images/karibskaplaza.jpg')}
 .collection-jewelry{background-image:url('../images/blinkita-portal.jpg')}
 .collection-overlay{position:absolute;inset:0;background:linear-gradient(0deg,rgba(9,25,21,.78),rgba(9,25,21,.03) 75%);transition:background .3s}
