@@ -162,12 +162,12 @@ h2{font-size:clamp(46px,5.4vw,74px);color:var(--forest);margin-bottom:28px}
 
 
 /* BLINKITA resident-partner direction */
-.hero-image{background-image:url('https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&w=2400&q=88');background-position:center 55%}
+.hero-image{background-image:url('../images/wellness/hero-resort.png');background-position:center 55%}
 .hero-content{max-width:900px}
 .hero h1{max-width:850px;font-size:clamp(52px,6.2vw,88px);line-height:1.08}
 .hero h1 em{display:inline;color:#ddc79e}
-.vitality-photo{background-image:url('https://images.unsplash.com/photo-1540541338287-41700207dee6?auto=format&fit=crop&w=1800&q=85')}
-.partnership-image{background-image:url('https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=1800&q=85')}
+.vitality-photo{background-image:url('../images/wellness/sanctuary.png')}
+.partnership-image{background-image:url('../images/wellness/sanctuary.png')}
 .collection-belize{background-image:url('../images/wellness/guest-experience.png')}
 .collection-sanctuary{background-image:url('../images/wellness/sanctuary.png')}
 .collection-jewelry{background-image:url('../images/wellness/villa-sunset.png')}
@@ -175,7 +175,7 @@ h2{font-size:clamp(46px,5.4vw,74px);color:var(--forest);margin-bottom:28px}
 .residence-copy{max-width:650px}
 .residence-copy h2{font-size:clamp(46px,5.2vw,70px)}
 .residence-copy>p:not(.eyebrow):not(.large-copy){font-size:13px;line-height:2;color:var(--muted)}
-.residence-image{min-height:570px;background:url('https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1600&q=85') center/cover no-repeat;position:relative}
+.residence-image{min-height:570px;background:url('../images/wellness/private-residence.png') center/cover no-repeat;position:relative}
 .residence-image:after{content:"";position:absolute;inset:18px;border:1px solid rgba(185,154,97,.8)}
 @media(max-width:760px){
  .hero h1{font-size:clamp(44px,10.5vw,66px)}
