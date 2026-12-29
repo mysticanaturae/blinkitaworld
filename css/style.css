@@ -168,9 +168,9 @@ h2{font-size:clamp(46px,5.4vw,74px);color:var(--forest);margin-bottom:28px}
 .hero h1 em{display:inline;color:#ddc79e}
 .vitality-photo{background-image:url('https://images.unsplash.com/photo-1540541338287-41700207dee6?auto=format&fit=crop&w=1800&q=85')}
 .partnership-image{background-image:url('https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=1800&q=85')}
-.collection-belize{background-image:url('https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&w=1200&q=85')}
-.collection-sanctuary{background-image:url('https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?auto=format&fit=crop&w=1200&q=85')}
-.collection-jewelry{background-image:url('https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?auto=format&fit=crop&w=1200&q=85')}
+.collection-belize{background-image:url('../images/wellness/guest-experience.png')}
+.collection-sanctuary{background-image:url('../images/wellness/sanctuary.png')}
+.collection-jewelry{background-image:url('../images/wellness/villa-sunset.png')}
 .residence{display:grid;grid-template-columns:1fr 1fr;gap:9%;align-items:center;background:#eae5d9}
 .residence-copy{max-width:650px}
 .residence-copy h2{font-size:clamp(46px,5.2vw,70px)}
@@ -232,3 +232,18 @@ h2{font-size:clamp(46px,5.4vw,74px);color:var(--forest);margin-bottom:28px}
  .model-grid article{min-height:0;padding:25px 0;border-right:0;border-bottom:1px solid rgba(38,52,46,.15);margin:0}
  .model-grid article:last-child{border-bottom:0}
 }
+
+.moments{background:var(--paper)}
+.moments .section-heading{margin-bottom:48px}
+.moments-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.moment-card{min-height:380px;position:relative;display:flex;align-items:flex-end;background-size:cover;background-position:center;overflow:hidden}
+.moment-card:before{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(8,26,21,.82),rgba(8,26,21,.02) 78%)}
+.moment-card>div{position:relative;padding:26px;color:#fff}
+.moment-card .eyebrow{font-size:8px;margin-bottom:10px}
+.moment-card h3{font-family:var(--serif);font-size:29px;line-height:1.2;font-weight:400;margin:0}
+.moment-guest{background-image:url('../images/wellness/guest-experience.png')}
+.moment-caribbean{background-image:url('../images/wellness/retreat-caribbean.png')}
+.moment-sunset{background-image:url('../images/wellness/retreat-sunset.png')}
+.moment-villa{background-image:url('../images/wellness/villa-sunset.png')}
+@media(max-width:1100px){.moments-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:520px){.moments-grid{grid-template-columns:1fr}.moment-card{min-height:340px}}
