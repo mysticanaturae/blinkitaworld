@@ -310,6 +310,8 @@ h2{font-size:clamp(46px,5.4vw,74px);color:var(--forest);margin-bottom:28px}
 .founder-short-copy>p:not(.eyebrow){font-size:13px;line-height:2;color:var(--muted)}
 .founder-short-copy .founder-highlight{font-family:var(--serif);font-size:clamp(23px,2.3vw,31px);color:var(--forest)}
 .partnership-content h2{font-size:clamp(45px,5vw,68px)}
+.exclusive-page .partnership-content .partnership-cta{margin-top:28px}
+@media(max-width:760px){.exclusive-page .partnership-content .partnership-cta{margin-top:22px}}
 .partnership-content .partnership-foundation{border-top:1px solid rgba(255,255,255,.2);padding-top:20px;margin-top:25px;color:rgba(255,255,255,.78);font-size:13px;line-height:2}
 .closing{background:#f1ede4}
 .closing h2{font-size:clamp(50px,6vw,82px)}
