@@ -525,3 +525,18 @@ h2{font-size:clamp(46px,5.4vw,74px);color:var(--forest);margin-bottom:28px}
     line-height:1.7;
   }
 }
+
+
+/* BLINKITA wordmark — confident brand presence */
+.site-header{height:104px}
+.site-header .brand{gap:15px;min-height:64px}
+.site-header .brand-sun{width:54px;height:54px;flex:0 0 54px}
+.site-header .brand-word{font-size:clamp(26px,2.15vw,32px);font-weight:700;letter-spacing:.19em;line-height:1}
+.site-header .brand sup{font-size:10px;margin:5px 0 0 -10px}
+@media(max-width:760px){
+  .site-header{height:78px}
+  .site-header .brand{gap:10px;min-height:48px}
+  .site-header .brand-sun{width:40px;height:40px;flex-basis:40px}
+  .site-header .brand-word{font-size:21px;letter-spacing:.17em}
+  .site-header .brand sup{font-size:8px;margin:4px 0 0 -7px}
+}
