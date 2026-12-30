@@ -482,3 +482,31 @@ h2{font-size:clamp(46px,5.4vw,74px);color:var(--forest);margin-bottom:28px}
   .exclusive-page .hero-urgency{margin-top:24px}
   .decision-interlude{padding:65px 22px}
 }
+
+
+/* Hero readability refinement: give the opening message the weight it deserves */
+.exclusive-page .hero .eyebrow.light{
+  font-size:11px;
+  letter-spacing:.2em;
+}
+.exclusive-page .hero-support{
+  font-size:clamp(17px,1.35vw,19px);
+  line-height:1.85;
+  max-width:820px;
+}
+.exclusive-page .hero-note{
+  font-size:12px;
+  line-height:1.7;
+  letter-spacing:.09em;
+}
+.exclusive-page .hero-urgency span{
+  font-size:12px;
+  letter-spacing:.12em;
+  line-height:1.8;
+}
+@media(max-width:760px){
+  .exclusive-page .hero .eyebrow.light{font-size:10px}
+  .exclusive-page .hero-support{font-size:16px;line-height:1.8}
+  .exclusive-page .hero-note{font-size:11px;line-height:1.65}
+  .exclusive-page .hero-urgency span{font-size:11px;letter-spacing:.08em}
+}
