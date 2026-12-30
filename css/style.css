@@ -1172,3 +1172,36 @@ h2{font-size:clamp(46px,5.4vw,74px);color:var(--forest);margin-bottom:28px}
     padding-bottom:8px;
   }
 }
+
+
+/* Hero contrast: keep the opening proposition readable over bright resort imagery */
+.exclusive-page .hero-shade{
+  background:
+    linear-gradient(90deg,
+      rgba(5,22,17,.88) 0%,
+      rgba(5,22,17,.76) 42%,
+      rgba(5,22,17,.58) 68%,
+      rgba(5,22,17,.28) 100%),
+    linear-gradient(0deg,rgba(5,22,17,.58) 0%,rgba(5,22,17,.12) 58%,rgba(5,22,17,.18) 100%);
+}
+.exclusive-page .hero-support{
+  color:#fff !important;
+  text-shadow:0 2px 12px rgba(0,0,0,.55);
+}
+.exclusive-page .hero h1,
+.exclusive-page .hero .eyebrow.light,
+.exclusive-page .hero-urgency p,
+.exclusive-page .hero-urgency span{
+  text-shadow:0 2px 12px rgba(0,0,0,.42);
+}
+@media(max-width:760px){
+  .exclusive-page .hero-shade{
+    background:
+      linear-gradient(90deg,rgba(5,22,17,.82),rgba(5,22,17,.66)),
+      linear-gradient(0deg,rgba(5,22,17,.58),rgba(5,22,17,.2));
+  }
+  .exclusive-page .hero-support{
+    color:#fff !important;
+    text-shadow:0 2px 10px rgba(0,0,0,.6);
+  }
+}
