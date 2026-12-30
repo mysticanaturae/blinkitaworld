@@ -347,3 +347,8 @@ h2{font-size:clamp(46px,5.4vw,74px);color:var(--forest);margin-bottom:28px}
     background-image:url("https://images.weserv.nl/?url=raw.githubusercontent.com%2Fmysticanaturae%2Fblinkitaworld%2Faf10aef1582f7f39b48211e62d7396691ac02da0%2Fimages-wellness%2FGolden%20Hour%20Caribbean%20Villa%20Retreat.png&w=900&q=76&output=webp&maxage=1y");
   }
 }
+
+
+/* Keep the hero note in the content flow, with deliberate breathing room below the CTA */
+.exclusive-page .hero-note{position:relative;left:auto;right:auto;bottom:auto;margin-top:54px;justify-content:flex-start;}
+@media(max-width:760px){.exclusive-page .hero-note{margin-top:42px;}}
