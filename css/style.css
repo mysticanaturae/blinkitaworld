@@ -510,3 +510,18 @@ h2{font-size:clamp(46px,5.4vw,74px);color:var(--forest);margin-bottom:28px}
   .exclusive-page .hero-note{font-size:11px;line-height:1.65}
   .exclusive-page .hero-urgency span{font-size:11px;letter-spacing:.08em}
 }
+
+
+/* Main headline-support statement: make the central proposition immediately readable */
+.exclusive-page .hero-support{
+  max-width:850px;
+  font-size:clamp(21px,1.8vw,26px);
+  line-height:1.65;
+  margin:0 0 24px;
+}
+@media(max-width:760px){
+  .exclusive-page .hero-support{
+    font-size:20px;
+    line-height:1.7;
+  }
+}
