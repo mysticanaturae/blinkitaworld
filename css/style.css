@@ -841,3 +841,149 @@ h2{font-size:clamp(46px,5.4vw,74px);color:var(--forest);margin-bottom:28px}
   .exclusive-page .experience-proof-grid{grid-template-columns:1fr}
   .exclusive-page .experience-proof-grid article{min-height:0;padding:25px 22px}
 }
+
+
+/* BLINKITA Living Time signature section */
+.exclusive-page .living-time{
+  background:#102820;
+  color:#f4f0e7;
+  padding-top:clamp(90px,10vw,145px);
+  padding-bottom:clamp(90px,10vw,145px);
+}
+.exclusive-page .living-time-intro{
+  max-width:980px;
+  margin:0 auto 72px;
+  text-align:center;
+}
+.exclusive-page .living-time .eyebrow{color:#c6ad7c}
+.exclusive-page .living-time-intro h2{
+  margin:0 auto 26px;
+  font-family:var(--serif);
+  font-size:clamp(38px,5.4vw,70px);
+  font-weight:400;
+  line-height:1.14;
+  color:#f4f0e7;
+}
+.exclusive-page .living-time-intro h2 em{color:#c6ad7c}
+.exclusive-page .living-time-lead{
+  max-width:790px;
+  margin:0 auto;
+  color:rgba(244,240,231,.82);
+  font-size:clamp(16px,1.45vw,19px);
+  line-height:1.9;
+}
+.exclusive-page .living-time-manifesto{
+  margin:32px auto 0;
+  color:#d8c8a6;
+  font-family:var(--serif);
+  font-size:clamp(20px,2.2vw,29px);
+  line-height:1.55;
+}
+.exclusive-page .living-time-manifesto strong{color:#fff;font-weight:400}
+.exclusive-page .living-time-content{
+  display:grid;
+  grid-template-columns:minmax(280px,.9fr) minmax(0,1.1fr);
+  align-items:center;
+  gap:clamp(42px,7vw,105px);
+  max-width:1120px;
+  margin:0 auto;
+}
+.exclusive-page .living-time-orbit{
+  position:relative;
+  width:min(100%,390px);
+  aspect-ratio:1;
+  margin:0 auto;
+  border:1px solid rgba(198,173,124,.55);
+  border-radius:50%;
+  display:grid;
+  place-items:center;
+}
+.exclusive-page .living-time-orbit:before,
+.exclusive-page .living-time-orbit:after{
+  content:"";
+  position:absolute;
+  inset:10%;
+  border:1px solid rgba(198,173,124,.32);
+  border-radius:50%;
+}
+.exclusive-page .living-time-orbit:after{inset:23%;border-color:rgba(198,173,124,.22)}
+.exclusive-page .orbit-core{
+  position:relative;
+  z-index:1;
+  width:42%;
+  aspect-ratio:1;
+  border-radius:50%;
+  background:radial-gradient(circle,#c5a66c 0%,#947447 72%,#735b3b 100%);
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  color:#102820;
+  text-align:center;
+  box-shadow:0 0 55px rgba(198,173,124,.16);
+}
+.exclusive-page .orbit-core span{font-size:9px;letter-spacing:.2em;margin-bottom:8px}
+.exclusive-page .orbit-core strong{font-family:var(--serif);font-size:clamp(20px,2.7vw,31px);font-weight:400;line-height:1.08}
+.exclusive-page .orbit-word{
+  position:absolute;
+  z-index:2;
+  padding:5px 10px;
+  background:#102820;
+  color:#d9c49c;
+  font-size:9px;
+  letter-spacing:.19em;
+}
+.exclusive-page .orbit-top{top:-6px;left:50%;transform:translateX(-50%)}
+.exclusive-page .orbit-bottom{bottom:-6px;left:50%;transform:translateX(-50%)}
+.exclusive-page .orbit-left{left:-26px;top:50%;transform:translateY(-50%)}
+.exclusive-page .orbit-right{right:-26px;top:50%;transform:translateY(-50%)}
+.exclusive-page .living-time-details{display:flex;flex-direction:column;gap:0}
+.exclusive-page .living-time-details article{
+  display:grid;
+  grid-template-columns:42px 1fr;
+  gap:18px;
+  padding:25px 0;
+  border-bottom:1px solid rgba(198,173,124,.28);
+}
+.exclusive-page .living-time-details article:first-child{border-top:1px solid rgba(198,173,124,.28)}
+.exclusive-page .living-time-details article>span{
+  color:#c6ad7c;
+  font-family:var(--serif);
+  font-size:22px;
+}
+.exclusive-page .living-time-details h3{
+  margin:0 0 9px;
+  color:#f4f0e7;
+  font-family:var(--serif);
+  font-size:clamp(22px,2.1vw,28px);
+  font-weight:400;
+}
+.exclusive-page .living-time-details p{
+  margin:0;
+  color:rgba(244,240,231,.76);
+  font-size:14px;
+  line-height:1.85;
+}
+.exclusive-page .living-time-close{
+  max-width:900px;
+  margin:72px auto 0;
+  padding-top:30px;
+  border-top:1px solid rgba(198,173,124,.35);
+  color:#d9c49c;
+  font-family:var(--serif);
+  font-size:clamp(21px,2.3vw,30px);
+  line-height:1.55;
+  text-align:center;
+}
+@media(max-width:800px){
+  .exclusive-page .living-time-intro{margin-bottom:50px}
+  .exclusive-page .living-time-content{grid-template-columns:1fr;gap:50px}
+  .exclusive-page .living-time-orbit{width:min(82vw,340px)}
+  .exclusive-page .living-time-close{margin-top:50px}
+}
+@media(max-width:480px){
+  .exclusive-page .living-time{padding-top:76px;padding-bottom:76px}
+  .exclusive-page .living-time-details article{grid-template-columns:30px 1fr;gap:12px}
+  .exclusive-page .orbit-left{left:-20px}
+  .exclusive-page .orbit-right{right:-20px}
+}
