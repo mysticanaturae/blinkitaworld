@@ -987,3 +987,52 @@ h2{font-size:clamp(46px,5.4vw,74px);color:var(--forest);margin-bottom:28px}
   .exclusive-page .orbit-left{left:-20px}
   .exclusive-page .orbit-right{right:-20px}
 }
+
+
+/* Tablet refinement: keep Living Time balanced instead of vertically stretched */
+@media (min-width:601px) and (max-width:900px){
+  .exclusive-page .living-time{
+    padding-top:82px;
+    padding-bottom:82px;
+  }
+  .exclusive-page .living-time-intro{
+    max-width:760px;
+    margin-bottom:42px;
+  }
+  .exclusive-page .living-time-content{
+    grid-template-columns:minmax(210px,.72fr) minmax(0,1.28fr);
+    gap:clamp(24px,4vw,38px);
+    max-width:760px;
+    align-items:center;
+  }
+  .exclusive-page .living-time-orbit{
+    width:min(100%,270px);
+  }
+  .exclusive-page .orbit-word{
+    font-size:8px;
+    letter-spacing:.14em;
+    padding:4px 7px;
+  }
+  .exclusive-page .orbit-left{left:-19px}
+  .exclusive-page .orbit-right{right:-19px}
+  .exclusive-page .orbit-core span{font-size:7px}
+  .exclusive-page .orbit-core strong{font-size:clamp(19px,2.8vw,25px)}
+  .exclusive-page .living-time-details article{
+    grid-template-columns:28px minmax(0,1fr);
+    gap:12px;
+    padding:17px 0;
+  }
+  .exclusive-page .living-time-details article>span{font-size:19px}
+  .exclusive-page .living-time-details h3{font-size:22px;margin-bottom:6px}
+  .exclusive-page .living-time-details p{font-size:12px;line-height:1.7}
+  .exclusive-page .living-time-close{
+    max-width:740px;
+    margin-top:42px;
+    padding-top:23px;
+    font-size:24px;
+  }
+}
+@media (max-width:600px){
+  .exclusive-page .living-time-content{grid-template-columns:1fr;gap:38px}
+  .exclusive-page .living-time-orbit{width:min(78vw,310px)}
+}
