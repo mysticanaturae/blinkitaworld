@@ -19,7 +19,7 @@ img{display:block;max-width:100%}
 .menu-toggle{display:none;border:0;background:none;color:#fff;font-size:25px}
 .hero{height:min(960px,100svh);min-height:720px;position:relative;display:flex;align-items:center;overflow:hidden;background:var(--forest)}
 .hero-image,.hero-shade{position:absolute;inset:0}
-.hero-image{background:url('../images/Blinkita-Hopkins-Beach.jpg') center 52%/cover no-repeat;transform:scale(1.02);animation:heroReveal 1.8s ease-out both}
+.hero-image{background:url('../images-wellness/Tropical Villa with Oceanfront Pool.png') center 52%/cover no-repeat;transform:scale(1.02);animation:heroReveal 1.8s ease-out both}
 .hero-shade{background:linear-gradient(90deg,rgba(7,25,20,.76) 0%,rgba(7,25,20,.45) 46%,rgba(7,25,20,.06) 100%),linear-gradient(0deg,rgba(7,25,20,.48),transparent 48%)}
 .hero-content{position:relative;z-index:2;color:#fff;max-width:820px;margin:65px 0 0 11%;padding:50px 30px 55px 0}
 .eyebrow{font-size:9px;letter-spacing:.24em;text-transform:uppercase;color:#8c7954;font-weight:600;margin:0 0 22px}
@@ -72,7 +72,7 @@ h2{font-size:clamp(46px,5.4vw,74px);color:var(--forest);margin-bottom:28px}
 .feature-panel .large-copy{margin-bottom:12px}
 .feature-panel .underlined-link{align-self:flex-start}
 .partnership{background:var(--forest);color:#fff;display:grid;grid-template-columns:.94fr 1.06fr;gap:9%;align-items:center}
-.partnership-image{min-height:670px;background:url('../images/Belize-Hopkins-Plaža.jpg') center/cover no-repeat;position:relative}
+.partnership-image{min-height:670px;background:url('../images-wellness/Golden Hour Caribbean Villa Retreat.png') center/cover no-repeat;position:relative}
 .partnership-image:after{content:"";position:absolute;inset:0;border:1px solid rgba(225,205,165,.35);margin:18px}
 .partnership-content{max-width:660px}
 .partnership-content h2{color:#fff;font-size:clamp(48px,5.4vw,72px)}
@@ -166,7 +166,7 @@ h2{font-size:clamp(46px,5.4vw,74px);color:var(--forest);margin-bottom:28px}
 .hero-content{max-width:900px}
 .hero h1{max-width:850px;font-size:clamp(52px,6.2vw,88px);line-height:1.08}
 .hero h1 em{display:inline;color:#ddc79e}
-.vitality-photo{background-image:url('../images/wellness/sanctuary.png')}
+.vitality-photo{background-image:url('../images-wellness/Luxurious Oceanfront Tropical Spa Retreat.png')}
 .partnership-image{background-image:url('../images/wellness/sanctuary.png')}
 .collection-belize{background-image:url('../images/wellness/guest-experience.png')}
 .collection-sanctuary{background-image:url('../images/wellness/sanctuary.png')}
@@ -200,7 +200,7 @@ h2{font-size:clamp(46px,5.4vw,74px);color:var(--forest);margin-bottom:28px}
 .retreats-copy h2{color:#fff;font-size:clamp(46px,5.2vw,70px)}
 .retreats-copy h2 em{color:#d9c49c}
 .retreats-copy p:not(.eyebrow){font-size:13px;line-height:2;color:rgba(255,255,255,.75)}
-.retreats-image{min-height:590px;background:url('../images/wellness/retreat-sunrise.png') center/cover no-repeat;position:relative}
+.retreats-image{min-height:590px;background:url('../images-wellness/Golden Sunrise Meditation Retreat.png') center/cover no-repeat;position:relative}
 .retreats-image:after{content:"";position:absolute;inset:18px;border:1px solid rgba(225,205,165,.45)}
 .living-time{display:grid;grid-template-columns:1fr 1fr;gap:9%;align-items:center;background:#f1ede4}
 .living-time-image{min-height:590px;background:url('../images/wellness/maya-living-time.png') center/cover no-repeat;position:relative}
