@@ -1146,3 +1146,29 @@ h2{font-size:clamp(46px,5.4vw,74px);color:var(--forest);margin-bottom:28px}
     line-height:1.4;
   }
 }
+
+
+/* Living Time: never crop the final copy on compact screens */
+.exclusive-page section.living-time{
+  height:auto !important;
+  min-height:0 !important;
+  max-height:none !important;
+  overflow:visible !important;
+}
+.exclusive-page .living-time-close{
+  display:block;
+  height:auto !important;
+  min-height:0 !important;
+  max-height:none !important;
+  overflow:visible !important;
+  white-space:normal;
+}
+@media (max-width:1100px){
+  .exclusive-page section.living-time{
+    padding-bottom:clamp(64px,9vw,96px) !important;
+  }
+  .exclusive-page .living-time-close{
+    margin-bottom:0 !important;
+    padding-bottom:8px;
+  }
+}
