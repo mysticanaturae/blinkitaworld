@@ -1260,3 +1260,35 @@ h2{font-size:clamp(46px,5.4vw,74px);color:var(--forest);margin-bottom:28px}
   .exclusive-page .hero-note{margin-top:24px}
   .exclusive-page .hero-urgency{margin-top:26px}
 }
+
+
+/* Partnership overview PDF calls to action */
+.exclusive-page .button-pdf{
+  border:1px solid rgba(255,255,255,.72);
+  background:rgba(16,40,32,.18);
+  color:#fff;
+  margin-top:0;
+}
+.exclusive-page .button-pdf:hover{
+  background:rgba(255,255,255,.12);
+  border-color:#fff;
+}
+.exclusive-page .button-pdf-dark{
+  border-color:var(--forest);
+  color:var(--forest);
+  background:transparent;
+}
+.exclusive-page .button-pdf-dark:hover{
+  color:#fff;
+  background:var(--forest);
+}
+
+/* Give the founder portrait a little more presence */
+.exclusive-page .founder-short-image img{
+  width:min(100%, 280px);
+}
+@media(max-width:760px){
+  .exclusive-page .founder-short-image img{
+    width:min(100%, 230px);
+  }
+}
