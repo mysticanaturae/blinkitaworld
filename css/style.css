@@ -676,3 +676,7 @@ h2{font-size:clamp(46px,5.4vw,74px);color:var(--forest);margin-bottom:28px}
   .exclusive-page .footer-contact{flex-direction:column;align-items:center;gap:7px}
   .exclusive-page .footer-contact span{display:none}
 }
+
+/* Five founder proof points, balanced across desktop and mobile */
+.exclusive-page .founder-proof{grid-template-columns:repeat(5,minmax(0,1fr))}
+@media(max-width:760px){.exclusive-page .founder-proof{grid-template-columns:repeat(2,minmax(0,1fr))}}
