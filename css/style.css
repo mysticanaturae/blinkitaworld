@@ -426,3 +426,59 @@ h2{font-size:clamp(46px,5.4vw,74px);color:var(--forest);margin-bottom:28px}
   .exclusive-page .hero-note{margin-top:26px}
   .difference{padding-top:85px;padding-bottom:85px}
 }
+
+
+/* Approved editorial sequence: quiet emphasis between cinematic sections */
+.exclusive-page .hero-note{
+  margin-top:30px;
+  margin-bottom:0;
+  letter-spacing:.08em;
+}
+.exclusive-page .hero-urgency{
+  margin-top:28px;
+}
+.decision-interlude{
+  background:#eae5d9;
+  color:var(--forest);
+  text-align:center;
+  padding:clamp(62px,8vw,112px) 24px;
+}
+.decision-interlude p{
+  max-width:940px;
+  margin:0 auto;
+  font-size:10px;
+  line-height:1.9;
+  letter-spacing:.19em;
+  text-transform:uppercase;
+  color:var(--muted);
+}
+.decision-interlude .decision-emphasis{
+  margin-top:13px;
+  font-family:var(--serif);
+  font-size:clamp(23px,3vw,38px);
+  line-height:1.45;
+  letter-spacing:.015em;
+  text-transform:none;
+  color:var(--forest);
+}
+.closing .closing-invitation{
+  margin:35px auto 18px!important;
+  font-family:var(--serif);
+  font-size:clamp(20px,2.2vw,27px)!important;
+  color:var(--forest)!important;
+}
+.closing .button-dark{
+  display:inline-flex;
+  justify-content:center;
+  align-items:center;
+  min-height:54px;
+  padding:17px 30px;
+  letter-spacing:.12em;
+  text-transform:uppercase;
+  font-size:10px;
+}
+@media(max-width:760px){
+  .exclusive-page .hero-note{margin-top:24px}
+  .exclusive-page .hero-urgency{margin-top:24px}
+  .decision-interlude{padding:65px 22px}
+}
