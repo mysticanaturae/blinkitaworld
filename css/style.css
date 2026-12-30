@@ -1292,3 +1292,48 @@ h2{font-size:clamp(46px,5.4vw,74px);color:var(--forest);margin-bottom:28px}
     width:min(100%, 230px);
   }
 }
+
+/* Make the partnership overview the clear next step from the hero */
+.exclusive-page .hero-actions .button-outline-light{
+  margin-top:0;
+}
+.exclusive-page .button-pdf-primary{
+  border-color:#f4f0e7;
+  background:#f4f0e7;
+  color:var(--forest);
+  box-shadow:0 8px 24px rgba(0,0,0,.18);
+}
+.exclusive-page .button-pdf-primary:hover{
+  background:#d9c49c;
+  border-color:#d9c49c;
+  color:var(--forest);
+}
+
+/* Present the residence and sanctuary as one integrated resort building */
+.exclusive-page .residency-elements{
+  grid-template-columns:minmax(0,1fr);
+  max-width:820px;
+}
+.exclusive-page .residency-house{
+  padding:30px 30px 27px;
+  border-color:rgba(225,205,165,.48);
+  background:rgba(255,255,255,.055);
+}
+.exclusive-page .residency-house p+p{
+  margin-top:14px;
+}
+.exclusive-page .residency-house .residency-house-signature{
+  margin-top:20px;
+  padding-top:18px;
+  border-top:1px solid rgba(225,205,165,.28);
+  color:#ead8b7;
+  font-family:var(--serif);
+  font-size:clamp(19px,1.8vw,24px);
+  line-height:1.5;
+}
+@media(max-width:760px){
+  .exclusive-page .residency-house{
+    padding:23px 20px 21px;
+  }
+}
+
