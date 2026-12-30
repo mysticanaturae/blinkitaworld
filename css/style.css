@@ -703,3 +703,35 @@ h2{font-size:clamp(46px,5.4vw,74px);color:var(--forest);margin-bottom:28px}
   .exclusive-page .founder-short-image{min-height:0;aspect-ratio:1/1;}
   .exclusive-page .founder-short-image img{min-height:0;}
 }
+
+
+/* Keep the current low-resolution founder portrait at its natural size */
+.exclusive-page .founder-short-image{
+  min-height:0 !important;
+  height:auto;
+  aspect-ratio:auto;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  overflow:visible;
+  background:none !important;
+}
+.exclusive-page .founder-short-image img{
+  display:block;
+  width:min(100%, 206px);
+  height:auto;
+  min-height:0;
+  max-height:none;
+  object-fit:contain;
+  object-position:center;
+}
+@media(max-width:760px){
+  .exclusive-page .founder-short-image{
+    min-height:0 !important;
+    aspect-ratio:auto;
+  }
+  .exclusive-page .founder-short-image img{
+    width:min(100%, 206px);
+    height:auto;
+  }
+}
