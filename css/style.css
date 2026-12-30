@@ -1036,3 +1036,113 @@ h2{font-size:clamp(46px,5.4vw,74px);color:var(--forest);margin-bottom:28px}
   .exclusive-page .living-time-content{grid-template-columns:1fr;gap:38px}
   .exclusive-page .living-time-orbit{width:min(78vw,310px)}
 }
+
+
+/* Living Time: compact tablet and mobile composition */
+@media (min-width:601px) and (max-width:1100px){
+  .exclusive-page .living-time{
+    padding:72px 5%;
+  }
+  .exclusive-page .living-time-intro{
+    max-width:760px;
+    margin-bottom:34px;
+  }
+  .exclusive-page .living-time-intro h2{
+    font-size:clamp(36px,4.4vw,48px);
+    margin-bottom:16px;
+  }
+  .exclusive-page .living-time-lead{
+    max-width:690px;
+    font-size:15px;
+    line-height:1.7;
+  }
+  .exclusive-page .living-time-manifesto{
+    margin-top:18px;
+    font-size:22px;
+    line-height:1.4;
+  }
+  .exclusive-page .living-time-content{
+    grid-template-columns:minmax(190px,.7fr) minmax(0,1.3fr);
+    max-width:820px;
+    gap:28px;
+    align-items:center;
+  }
+  .exclusive-page .living-time-orbit{
+    width:min(100%,245px);
+  }
+  .exclusive-page .orbit-word{
+    font-size:7px;
+    letter-spacing:.12em;
+    padding:4px 6px;
+  }
+  .exclusive-page .orbit-left{left:-17px}
+  .exclusive-page .orbit-right{right:-17px}
+  .exclusive-page .orbit-core span{font-size:7px;margin-bottom:5px}
+  .exclusive-page .orbit-core strong{font-size:22px}
+  .exclusive-page .living-time-details article{
+    grid-template-columns:24px minmax(0,1fr);
+    gap:10px;
+    padding:13px 0;
+  }
+  .exclusive-page .living-time-details article>span{font-size:18px}
+  .exclusive-page .living-time-details h3{font-size:20px;margin-bottom:5px}
+  .exclusive-page .living-time-details p{font-size:12px;line-height:1.6}
+  .exclusive-page .living-time-close{
+    max-width:720px;
+    margin-top:32px;
+    padding-top:20px;
+    font-size:22px;
+  }
+}
+@media (max-width:600px){
+  .exclusive-page .living-time{
+    padding:58px 22px;
+  }
+  .exclusive-page .living-time-intro{
+    margin-bottom:26px;
+  }
+  .exclusive-page .living-time-intro h2{
+    font-size:clamp(32px,8.5vw,40px);
+    line-height:1.12;
+    margin-bottom:15px;
+  }
+  .exclusive-page .living-time-lead{
+    font-size:14px;
+    line-height:1.65;
+  }
+  .exclusive-page .living-time-manifesto{
+    margin-top:17px;
+    font-size:19px;
+    line-height:1.4;
+  }
+  .exclusive-page .living-time-content{
+    grid-template-columns:1fr;
+    gap:24px;
+  }
+  .exclusive-page .living-time-orbit{
+    width:min(58vw,205px);
+  }
+  .exclusive-page .orbit-word{
+    font-size:6px;
+    letter-spacing:.1em;
+    padding:3px 5px;
+  }
+  .exclusive-page .orbit-left{left:-15px}
+  .exclusive-page .orbit-right{right:-15px}
+  .exclusive-page .orbit-core span{font-size:6px;margin-bottom:4px}
+  .exclusive-page .orbit-core strong{font-size:19px}
+  .exclusive-page .living-time-details article{
+    grid-template-columns:24px minmax(0,1fr);
+    gap:9px;
+    padding:12px 0;
+  }
+  .exclusive-page .living-time-details article>span{font-size:17px}
+  .exclusive-page .living-time-details h3{font-size:20px;margin-bottom:5px}
+  .exclusive-page .living-time-details p{font-size:12px;line-height:1.6}
+  .exclusive-page .living-time-close{
+    margin-top:27px;
+    padding-top:18px;
+    font-size:19px;
+    line-height:1.4;
+  }
+}
